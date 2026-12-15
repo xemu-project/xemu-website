@@ -16,7 +16,7 @@ create a game backup. You can backup your legally purchased games by:
 * Using your computer to connect via FTP to your real Xbox running a custom
   dashboard. You can simply insert the disc and transfer the game files from the
   `D` directory to your computer.
-* Purchasing and using a special, reflashed DVD drive. [More details here](http://wiki.redump.org/index.php?title=Microsoft_Xbox_and_Xbox_360_Dumping_Guide).
+* Purchasing and using a special, reflashed DVD drive. [More details here](http://wiki.redump.info/index.php?title=Microsoft_Xbox_and_Xbox_360_Dumping_Guide).
 
 ## Creating XISOs
 
